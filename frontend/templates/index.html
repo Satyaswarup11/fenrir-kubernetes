@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fenrir</title>
+</head>
+<body>
+    <p> Fenrir app</p>
+    <p> Names</p>
+    {% for name in data %}
+        <p>{{ name }}</p>
+    {% endfor %}
+    <p>Environment Variables:</p>
+    {% for key, value in env.items() %}
+        <p>{{ key }}: {{ value }}</p>
+    {% endfor %}
+    
+</body>
+    <style>
+        body {
+            background-color: #121212;
+            color: yellow;
+            
+        }
+    </style>
+</html>
